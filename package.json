@@ -1,0 +1,21 @@
+{
+  "name": "gpt-5-2-pro-chat-clone",
+  "version": "1.0.0",
+  "description": "A ChatGPT-style web app wired to gpt-5.2-pro",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "chatgpt-clone",
+    "openai",
+    "gpt-5.2-pro"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

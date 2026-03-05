@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPT-5.2 Pro Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <h1>GPT-5.2 Pro</h1>
+          <p>Chat Clone</p>
+        </div>
+        <button id="new-chat-btn" class="new-chat-btn" type="button">New chat</button>
+        <section class="memory-panel" aria-label="Memory">
+          <h3>Memory</h3>
+          <form id="memory-form" class="memory-form" autocomplete="off">
+            <label class="sr-only" for="memory-input">New memory</label>
+            <input
+              id="memory-input"
+              name="memory"
+              type="text"
+              maxlength="280"
+              placeholder="Remember: I prefer concise answers"
+            />
+            <button id="memory-save-btn" type="submit">Save</button>
+          </form>
+          <div id="memory-list" class="memory-list" aria-live="polite"></div>
+        </section>
+        <div class="sidebar-footnote">
+          <span id="model-pill">Model: gpt-5.2-pro</span>
+        </div>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <h2>How can I help?</h2>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite"></section>
+
+        <form id="chat-form" class="composer" autocomplete="off">
+          <div class="composer-top">
+            <button id="attach-btn" class="attach-btn" type="button">Attach</button>
+            <div id="selected-attachments" class="selected-attachments" aria-live="polite"></div>
+            <input id="file-input" class="sr-only" type="file" multiple />
+          </div>
+          <div class="composer-row">
+            <label for="prompt" class="sr-only">Message</label>
+            <textarea
+              id="prompt"
+              name="prompt"
+              rows="1"
+              placeholder="Message GPT-5.2 Pro"
+            ></textarea>
+            <button id="send-btn" type="submit">Send</button>
+          </div>
+        </form>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
